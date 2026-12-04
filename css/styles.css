@@ -726,6 +726,79 @@ tbody tr:last-child td {
     transform: scale(1.02);
 }
 
+/* GPS-art gallery */
+.gps-art-page {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.gps-art-main {
+    flex: 1;
+}
+
+.gps-art-brand {
+    margin: 0;
+    font-size: 1.5rem;
+    letter-spacing: 0.04em;
+}
+
+.gps-art-brand .fa-strava {
+    color: var(--strava);
+    font-size: 1.75rem;
+}
+
+.gps-art-section {
+    padding-top: clamp(32px, 5vw, 64px);
+}
+
+.gps-art-heading {
+    margin-bottom: 24px;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.gps-art-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    padding-bottom: var(--section-top);
+}
+
+.gps-art-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow-soft);
+}
+
+.gps-art-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 18px;
+}
+
+.gps-art-card-content h2 {
+    margin-bottom: 8px;
+    font-size: 1.35rem;
+}
+
+.gps-art-card-content p {
+    flex: 1;
+    margin: 0 0 18px;
+}
+
+.gps-art-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: auto;
+}
+
 /* Footer */
 .site-footer {
     display: flex;
@@ -780,6 +853,10 @@ tbody tr:last-child td {
 
     .story-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gps-art-grid {
+        grid-template-columns: 1fr;
     }
 
     .download-band {
