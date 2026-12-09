@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Futás közben megrajzolt GPS-art alakzatok, Strava-útvonalakkal és letölthető GPX-fájlokkal.">
     <title>GPS-ART | Futóútvonalak</title>
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/svg+xml" href="../assets/images/dino_route.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
           integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
           crossorigin="anonymous">
@@ -14,8 +14,9 @@
 <body class="gps-art-page">
     <header class="site-header">
         <h1 class="brand gps-art-brand">
-            <i class="fa-brands fa-strava" aria-hidden="true"></i>
+            <img class="gps-art-brand-icon" src="../assets/images/dino_route.svg" alt="" aria-hidden="true">
             <span>GPS-ART</span>
+            <span class="gps-art-update">Utolsó frissítés: 2026.12.09.</span>
         </h1>
         <nav class="site-nav" aria-label="GPS-art szekciók">
             <a href="#own-routes">Saját útvonalak</a>
@@ -137,9 +138,31 @@
         <section id="guest-drawings" class="section gps-art-section" aria-labelledby="guest-drawings-heading">
             <p class="eyebrow">Vendég alakzatok</p>
             <h2 id="guest-drawings-heading" class="gps-art-heading">Gödöllői dombság és Nagytarcsa környezetéből</h2>
-            <p>
-                Ide jönnek mások által készített alakzatok...
-            </p>
+            <div class="gps-art-grid">
+
+                <article class="gps-art-card">
+                    <div class="strava-embed-placeholder" data-embed-type="route" data-embed-id="3565353525888545800" data-style="standard" data-map-hash="12.52/47.54571/19.30493" data-from-embed="true" data-token="bqPO0fXd7EC71oPOBmgWCSLTZQ2I22Grkw2CzGeLC78"></div>
+                    <div class="gps-art-card-content">
+                        <h2>Nagytarcsa címere</h2>
+                        <p>Dorka, Viki és Csabi alkotása. Szántóföldeken vezet, csak ha nincs bevetve!</p>
+                        <div class="gps-art-actions">
+                            <a class="button primary" href="../assets/gpx/Nagytarcsa_cimer.gpx" download>GPX letöltése</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="gps-art-card">
+                    <div class="strava-embed-placeholder" data-embed-type="route" data-embed-id="3565365818279140878" data-style="standard" data-map-hash="12.92/47.54778/19.30327" data-from-embed="true" data-token="cvDLKPIU_O-X6I4yb4dyCyFEyJHkNLZHEXt4y-LHba0"></div>
+                    <div class="gps-art-card-content">
+                        <h2>Mikulás fej</h2>
+                        <p>Dorka és Csabi alkotása. Szántóföldeken vezet, csak ha nincs bevetve!</p>
+                        <div class="gps-art-actions">
+                            <a class="button primary" href="../assets/gpx/Mikulas.gpx" download>GPX letöltése</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
         </section>
     </main>
 

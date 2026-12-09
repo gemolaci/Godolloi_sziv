@@ -743,9 +743,17 @@ tbody tr:last-child td {
     letter-spacing: 0.04em;
 }
 
-.gps-art-brand .fa-strava {
-    color: var(--strava);
-    font-size: 1.75rem;
+.gps-art-update {
+    margin-left: 10px;
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+.gps-art-brand-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    object-fit: contain;
 }
 
 .gps-art-section {
